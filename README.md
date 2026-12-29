@@ -1,3 +1,6 @@
+> **项目已迁移至 [PS1 两作简体中文汉化合集](https://github.com/XEMPZ/PS1-Satomi-AncientRoman-zh-CN)。**
+> 最新统一发布包：[合集 Releases](https://github.com/XEMPZ/PS1-Satomi-AncientRoman-zh-CN/releases/tag/r10-v13-experimental-mitnc)。本仓库仅保留原有版本与历史资料。
+
 # 里见之谜（SLPS-00613）简体中文实验版 r10
 
 这是爱好者实验性质的 PS1 汉化补丁，非官方发行，未完整通关、仍有漏译和显示问题。请自行准备与校验值一致的日版原盘。仓库不提供游戏镜像、BIOS、原始音轨或原始资源包。
